@@ -1,0 +1,875 @@
+Run ID: 2bec7280-4f00-4627-850c-e3ad18a50871
+Timestamp: 2026-01-07_21-13-52
+Total Chunks: 174
+================================================================================
+
+Chunk #1
+ClassName: RunStartedEvent
+Data: RunStartedEvent(created_at=1767791622, event='RunStarted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None, model='z-ai/glm-4.7', model_provider='OpenRouter')
+--------------------------------------------------------------------------------
+
+Chunk #2
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='I', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #3
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content="'ll", workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #4
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' search', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #5
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' for', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #6
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #7
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' latest', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #8
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' cryptocurrency', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #9
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' prices', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #10
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' for', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #11
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' you', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #12
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #13
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #14
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791624, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791623-7Txy7yOnYhSaPAA6rX8X', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #15
+ClassName: ToolCallStartedEvent
+Data: ToolCallStartedEvent(created_at=1767791624, event='ToolCallStarted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None, tool=ToolExecution(tool_call_id='call_11982529dc7442ab98c27057', tool_name='search_web', tool_args={'query': 'cryptocurrency prices today Bitcoin Ethereum latest', 'depth': 'standard'}, tool_call_error=None, result=None, metrics=None, child_run_id=None, stop_after_tool_call=False, created_at=1767791624, requires_confirmation=None, confirmed=None, confirmation_note=None, requires_user_input=None, user_input_schema=None, answered=None, external_execution_required=None))
+--------------------------------------------------------------------------------
+
+Chunk #16
+ClassName: ToolCallCompletedEvent
+Data: ToolCallCompletedEvent(created_at=1767791628, event='ToolCallCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='search_web(query=cryptocurrency prices today Bitcoin Ethereum latest, depth=standard) completed in 3.7451s. ', tool=ToolExecution(tool_call_id='call_11982529dc7442ab98c27057', tool_name='search_web', tool_args={'query': 'cryptocurrency prices today Bitcoin Ethereum latest', 'depth': 'standard'}, tool_call_error=False, result='Answer: As of the latest data:\n\n- Bitcoin price is around $93,000 to $94,127.\n- Ethereum price is approximately $3,162 to $3,250.\n\nBitcoin dominance is about 56.6% to 58.18%, and Ethereum dominance is around 11.9%. Both cryptocurrencies have shown recent gains and increased trading volumes.\n\nSources:\n', metrics=Metrics(input_tokens=0, output_tokens=0, total_tokens=0, cost=None, audio_input_tokens=0, audio_output_tokens=0, audio_total_tokens=0, cache_read_tokens=0, cache_write_tokens=0, reasoning_tokens=0, timer=None, time_to_first_token=None, duration=None, provider_metrics=None, additional_metrics=None), child_run_id=None, stop_after_tool_call=False, created_at=1767791628, requires_confirmation=None, confirmed=None, confirmation_note=None, requires_user_input=None, user_input_schema=None, answered=None, external_execution_required=None), images=None, videos=None, audio=None)
+--------------------------------------------------------------------------------
+
+Chunk #17
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Based', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #18
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' on', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #19
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #20
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' latest', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #21
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' market', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #22
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' data', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #23
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=',', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #24
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' here', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #25
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' are', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #26
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #27
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' current', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #28
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' cryptocurrency', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #29
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' prices', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #30
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':\n\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #31
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='**', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #32
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Major', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #33
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Crypt', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #34
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='oc', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #35
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='urrencies', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #36
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #37
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='**\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #38
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #39
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' **', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #40
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Bitcoin', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #41
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' (', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #42
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='BTC', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #43
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791629, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=')**', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #44
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #45
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' $', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #46
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='93', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #47
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=',', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #48
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='000', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #49
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' -', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #50
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' $', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #51
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='94', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #52
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=',', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #53
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='127', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #54
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #55
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #56
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' **', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #57
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='E', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #58
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='there', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #59
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='um', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #60
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' (', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #61
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='ETH', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #62
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=')**', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #63
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #64
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' $', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #65
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='3', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #66
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=',', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #67
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='162', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #68
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' -', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #69
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' $', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #70
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='3', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #71
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=',', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #72
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='250', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #73
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='\n\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #74
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='**', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #75
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Market', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #76
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Statistics', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #77
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #78
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='**\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #79
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #80
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Bitcoin', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #81
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' dominance', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #82
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #83
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' ', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #84
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='56', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #85
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #86
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='6', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #87
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='%', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #88
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' -', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #89
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' ', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #90
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='58', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #91
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #92
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='18', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #93
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='%\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #94
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #95
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Ethereum', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #96
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' dominance', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #97
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #98
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' ', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #99
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='11', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #100
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #101
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='9', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #102
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='%\n\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #103
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Both', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #104
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Bitcoin', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #105
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #106
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Ethereum', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #107
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' have', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #108
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' shown', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #109
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' recent', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #110
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' gains', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #111
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' with', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #112
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' increased', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #113
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' trading', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #114
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' volumes', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #115
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #116
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Please', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #117
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' note', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #118
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' that', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #119
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' cryptocurrency', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #120
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' prices', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #121
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' are', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #122
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' highly', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #123
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' volatile', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #124
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #125
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' can', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #126
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' change', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #127
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' rapidly', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #128
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' throughout', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #129
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #130
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' day', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #131
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #132
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' For', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #133
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #134
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791630, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' most', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #135
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' up', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #136
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-to', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #137
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-date', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #138
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' prices', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #139
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=',', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #140
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' I', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #141
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' recommend', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #142
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' checking', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #143
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' real', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #144
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='-time', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #145
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' cryptocurrency', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #146
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' exchanges', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #147
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' or', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #148
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' price', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #149
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' tracking', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #150
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' platforms', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #151
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.\n\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #152
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Would', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #153
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' you', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #154
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' like', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #155
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' me', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #156
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' to', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #157
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' look', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #158
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' up', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #159
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' prices', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #160
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' for', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #161
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' any', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #162
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' specific', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #163
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' cryptocurrencies', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #164
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' or', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #165
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' provide', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #166
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' more', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #167
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' detailed', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #168
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' market', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #169
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' information', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #170
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='?', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #171
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #172
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791631, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #173
+ClassName: RunContentCompletedEvent
+Data: RunContentCompletedEvent(created_at=1767791631, event='RunContentCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None)
+--------------------------------------------------------------------------------
+
+Chunk #174
+ClassName: RunCompletedEvent
+Data: RunCompletedEvent(created_at=1767791631, event='RunCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='474856c7-0847-415b-889d-2192ce1ae342', parent_run_id=None, session_id='39934c6d-a0eb-4866-a93c-de976affe6c7', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content="I'll search for the latest cryptocurrency prices for you.Based on the latest market data, here are the current cryptocurrency prices:\n\n**Major Cryptocurrencies:**\n- **Bitcoin (BTC)**: $93,000 - $94,127\n- **Ethereum (ETH)**: $3,162 - $3,250\n\n**Market Statistics:**\n- Bitcoin dominance: 56.6% - 58.18%\n- Ethereum dominance: 11.9%\n\nBoth Bitcoin and Ethereum have shown recent gains with increased trading volumes. Please note that cryptocurrency prices are highly volatile and can change rapidly throughout the day. For the most up-to-date prices, I recommend checking real-time cryptocurrency exchanges or price tracking platforms.\n\nWould you like me to look up prices for any specific cryptocurrencies or provide more detailed market information?", content_type='str', reasoning_content=None, citations=None, model_provider_data={'id': 'gen-1767791628-9TmZmF20ggFV3ihcqjRy', 'model_extra': {'provider': 'Novita'}}, images=None, videos=None, audio=None, response_audio=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None, metadata=None, metrics=Metrics(input_tokens=654, output_tokens=189, total_tokens=843, cost=0.000594639, audio_input_tokens=0, audio_output_tokens=0, audio_total_tokens=0, cache_read_tokens=301, cache_write_tokens=0, reasoning_tokens=0, timer=<agno.utils.timer.Timer object at 0x1059c1f50>, time_to_first_token=5.468723375117406, duration=8.842203292064369, provider_metrics=None, additional_metrics=None), session_state={'current_session_id': '39934c6d-a0eb-4866-a93c-de976affe6c7', 'current_run_id': '474856c7-0847-415b-889d-2192ce1ae342'})
+--------------------------------------------------------------------------------
+

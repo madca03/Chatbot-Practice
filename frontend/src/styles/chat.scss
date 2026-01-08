@@ -1,0 +1,1057 @@
+/**
+ * Chat interface styles - ChatGPT-like Theme
+ * Clean, minimal design with neutral colors and document-style layout
+ */
+
+@use './variables' as *;
+
+// ============================================
+// Main Chat Container
+// ============================================
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  background: $bg-primary;
+}
+
+// ============================================
+// Header - Minimal Design
+// ============================================
+.chat-header {
+  height: 56px;
+  padding: 0 1rem;
+  background: $bg-primary;
+  border-bottom: 1px solid $border-primary;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+
+  h1 {
+    font-size: $font-size-base;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+    margin: 0;
+  }
+
+  p {
+    display: none; // Hide technical subtitle
+  }
+
+  a {
+    background: $bg-secondary;
+    color: $text-primary;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: $font-weight-medium;
+    font-size: $font-size-sm;
+    border: 1px solid $border-primary;
+    transition: all 0.2s;
+
+    &:hover {
+      background: $bg-tertiary;
+      border-color: $border-secondary;
+    }
+  }
+}
+
+// ============================================
+// Transcript Area - Centered Layout
+// ============================================
+.chat-transcript {
+  flex: 1;
+  overflow-y: auto;
+  padding: $spacing-lg;
+  background: $bg-primary;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch; // Changed from center to stretch for full width
+  width: $content-max-width;
+  position: relative; // For positioning scroll button
+
+  // Center content container
+  .transcript-content {
+    width: 100%;
+    max-width: $content-max-width; // Changed from $content-max-width to 100%
+  }
+}
+
+// ============================================
+// Scroll to Bottom Button
+// ============================================
+.scroll-to-bottom {
+  position: fixed;
+  bottom: 100px;
+  right: 32px;
+  width: 40px;
+  height: 40px;
+  background: $bg-secondary;
+  border: 1px solid $border-primary;
+  border-radius: 50%;
+  color: $text-primary;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition-normal;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+
+  &:hover {
+    background: $bg-tertiary;
+    border-color: $border-secondary;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent-primary;
+    outline-offset: 2px;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+}
+
+// ============================================
+// Empty State - Enhanced
+// ============================================
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: $spacing-2xl $spacing-lg;
+  text-align: center;
+}
+
+.empty-state-title {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-medium;
+  color: $text-primary;
+  margin-bottom: $spacing-sm;
+}
+
+.empty-state-description {
+  font-size: $font-size-base;
+  color: $text-secondary;
+  margin-bottom: $spacing-xl;
+  max-width: 480px;
+}
+
+.suggestion-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: $spacing-sm;
+  width: 100%;
+  max-width: $content-max-width;
+}
+
+.suggestion-card {
+  padding: $spacing-md;
+  background: $bg-secondary;
+  border: 1px solid $border-primary;
+  border-radius: $border-radius-md;
+  text-align: left;
+  cursor: pointer;
+  transition: all $transition-normal;
+
+  &:hover {
+    background: $bg-tertiary;
+    border-color: $border-secondary;
+  }
+
+  .card-title {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $text-primary;
+    margin-bottom: 0.25rem;
+  }
+
+  .card-description {
+    font-size: $font-size-xs;
+    color: $text-secondary;
+  }
+}
+
+// ============================================
+// Messages - Full-width Document Style
+// ============================================
+.chat-message {
+  width: 100%;
+  max-width: $content-max-width; // Changed from $content-max-width to 100%
+  margin-bottom: $spacing-lg;
+  animation: fadeIn $transition-normal ease-in;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// User messages - subtle gray background
+.user-message {
+  .message-content {
+    background: $user-msg-bg;
+    border-radius: $border-radius-md;
+    padding: 12px 16px;
+    color: $text-primary;
+    font-size: $font-size-base;
+    line-height: $line-height-normal;
+    max-width: 100%;
+
+    p {
+      margin: 0;
+    }
+  }
+}
+
+// AI messages - transparent background
+.ai-message {
+  .message-content {
+    background: transparent;
+    padding: 0;
+    color: $text-primary;
+    font-size: $font-size-base;
+    line-height: $line-height-normal;
+    width: 100%;
+    min-width: 100%;
+    display: block;
+
+    p {
+      margin-bottom: 1rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+// Message headers (sender & timestamp) - Hidden
+.message-header {
+  display: none;
+}
+
+// ============================================
+// Message Content Styling
+// ============================================
+.message-content {
+  // Headings
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: $font-weight-semibold;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    line-height: $line-height-tight;
+  }
+
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; }
+  h3 { font-size: $font-size-lg; }
+
+  // User message inline code
+  .user-message & {
+    code {
+      background: rgba(0, 0, 0, 0.06);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: $bg-tertiary;
+      padding: 12px;
+      border-radius: 8px;
+      margin: 8px 0;
+    }
+  }
+
+  // AI message code blocks
+  .ai-message & {
+    pre {
+      background: $bg-secondary;
+      border: 1px solid $border-primary;
+      border-radius: $border-radius-sm;
+      padding: 12px;
+      margin: 12px 0;
+      overflow-x: auto;
+
+      code {
+        background: transparent;
+        padding: 0;
+        color: inherit;
+        font-size: $font-size-sm;
+      }
+    }
+
+    code {
+      background: rgba(0, 0, 0, 0.06);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: 'Courier New', monospace;
+    }
+  }
+
+  // Lists
+  ul, ol {
+    margin: 12px 0;
+    padding-left: 24px;
+
+    li {
+      margin-bottom: 6px;
+    }
+  }
+
+  // Blockquotes
+  blockquote {
+    border-left: 3px solid $border-primary;
+    padding-left: 16px;
+    margin: 12px 0;
+    color: $text-secondary;
+  }
+
+  // Links
+  a {
+    color: $text-primary;
+    text-decoration: underline;
+    text-decoration-color: $border-primary;
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+
+  // Tables
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0;
+  }
+
+  th, td {
+    border: 1px solid $border-primary;
+    padding: 8px;
+    text-align: left;
+  }
+
+  th {
+    background: $bg-secondary;
+    font-weight: $font-weight-semibold;
+  }
+
+  // Horizontal rule
+  hr {
+    border: none;
+    border-top: 1px solid $border-primary;
+    margin: 16px 0;
+  }
+
+  // Strong and emphasis
+  strong {
+    font-weight: $font-weight-semibold;
+  }
+
+  em {
+    font-style: italic;
+  }
+}
+
+// ============================================
+// Reasoning Section - Minimal Design
+// ============================================
+.message-reasoning {
+  margin-bottom: 1rem;
+  border: 1px solid $border-primary;
+  border-radius: $border-radius-sm;
+  overflow: hidden;
+  background: $bg-secondary;
+}
+
+.reasoning-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  cursor: pointer;
+  user-select: none;
+  transition: background $transition-normal;
+
+  &:hover {
+    background: $bg-tertiary;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent-primary;
+    outline-offset: -2px;
+  }
+}
+
+.reasoning-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-secondary;
+}
+
+.reasoning-toggle {
+  background: none;
+  border: none;
+  color: $text-secondary;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform $transition-slow ease;
+  transform-origin: center;
+
+  &.collapsed {
+    transform: rotate(-90deg);
+  }
+}
+
+.reasoning-content {
+  padding: 12px 16px;
+  font-size: $font-size-sm;
+  line-height: $line-height-normal;
+  color: $text-secondary;
+  border-top: 1px solid $border-primary;
+  max-height: 400px;
+  overflow-y: auto;
+  transition: all $transition-slow ease;
+  opacity: 1;
+
+  // Scrollbar styling
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $border-primary;
+    border-radius: 3px;
+
+    &:hover {
+      background: $border-secondary;
+    }
+  }
+
+  &.collapsed {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+
+  // Markdown styling within reasoning
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: $font-weight-semibold;
+    margin: 0.75rem 0 0.5rem 0;
+    font-size: $font-size-base;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  ul, ol {
+    margin: 8px 0;
+    padding-left: 20px;
+  }
+
+  code {
+    background: rgba(0, 0, 0, 0.08);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+
+  pre {
+    background: $bg-tertiary;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 8px 0;
+
+    code {
+      background: transparent;
+      padding: 0;
+    }
+  }
+}
+
+// ============================================
+// BEM Variants for Reasoning Display
+// ============================================
+.chat-message__reasoning {
+  @extend .message-reasoning;
+}
+
+.chat-message__reasoning-header {
+  @extend .reasoning-header;
+}
+
+.chat-message__reasoning-title {
+  @extend .reasoning-title;
+}
+
+.chat-message__toggle {
+  @extend .reasoning-toggle;
+
+  &--collapsed {
+    @extend .reasoning-toggle;
+    transform: rotate(-90deg);
+  }
+}
+
+.chat-message__reasoning-content {
+  @extend .reasoning-content;
+
+  &--collapsed {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+}
+
+// ============================================
+// Tool Calls Section - Similar to Reasoning
+// ============================================
+.chat-message__tool-calls {
+  margin-bottom: 1rem;
+  border: 1px solid $border-primary;
+  border-radius: $border-radius-sm;
+  overflow: hidden;
+  background: $bg-secondary;
+}
+
+.chat-message__tool-calls-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  cursor: pointer;
+  user-select: none;
+  transition: background $transition-normal;
+
+  &:hover {
+    background: $bg-tertiary;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent-primary;
+    outline-offset: -2px;
+  }
+
+  &--collapsed {
+    border-bottom: none;
+  }
+}
+
+.chat-message__tool-calls-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-primary;
+}
+
+.chat-message__tool-calls-content {
+  padding: 12px 16px;
+  font-size: $font-size-sm;
+  line-height: $line-height-normal;
+  color: $text-primary;
+  border-top: 1px solid $border-primary;
+  max-height: 600px;
+  overflow-y: auto;
+  transition: all $transition-slow ease;
+  opacity: 1;
+
+  // Scrollbar styling
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $border-primary;
+    border-radius: 3px;
+
+    &:hover {
+      background: $border-secondary;
+    }
+  }
+
+  &--collapsed {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+}
+
+// Individual tool call items
+.chat-message__tool-call {
+  margin-bottom: 12px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.chat-message__tool-call-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid $border-primary;
+
+  &--clickable {
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    transition: background $transition-normal;
+
+    &:hover {
+      background: $bg-tertiary;
+      border-radius: 4px;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $accent-primary;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+  }
+}
+
+.chat-message__tool-call-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chat-message__tool-call-toggle {
+  color: $text-secondary;
+  font-size: 10px;
+  transition: transform $transition-slow ease;
+  transform-origin: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &--collapsed {
+    transform: rotate(-90deg);
+  }
+}
+
+.chat-message__tool-call-input {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  background: $bg-primary;
+  border-radius: 6px;
+  border: 1px solid $border-primary;
+}
+
+.chat-message__tool-call-input-label {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $text-secondary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chat-message__tool-call-input-value {
+  font-size: $font-size-sm;
+  color: $text-primary;
+  font-family: 'Courier New', monospace;
+  line-height: $line-height-normal;
+  word-break: break-word;
+}
+
+.chat-message__tool-call-name {
+  font-family: 'Courier New', monospace;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $text-primary;
+  background: $bg-tertiary;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.chat-message__tool-call-status {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  padding: 2px 8px;
+  border-radius: 4px;
+
+  &--started {
+    color: #D97706;
+    background: #FEF3C7;
+  }
+
+  &--completed {
+    color: #059669;
+    background: #D1FAE5;
+  }
+
+  &--error {
+    color: #DC2626;
+    background: #FEE2E2;
+  }
+}
+
+.chat-message__tool-call-result {
+  font-size: $font-size-sm;
+  line-height: $line-height-normal;
+  color: $text-secondary;
+  background: $bg-tertiary;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 8px;
+  transition: all $transition-slow ease;
+  opacity: 1;
+  max-height: 500px;
+  overflow-y: auto;
+
+  // Scrollbar styling
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $border-primary;
+    border-radius: 3px;
+
+    &:hover {
+      background: $border-secondary;
+    }
+  }
+
+  &--collapsed {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 0;
+    opacity: 0;
+    overflow: hidden;
+  }
+
+  p {
+    margin: 0;
+
+    &:not(:last-child) {
+      margin-bottom: 0.5rem;
+    }
+  }
+}
+
+.chat-message__tool-call-error {
+  color: #DC2626;
+  font-weight: $font-weight-medium;
+}
+
+// ============================================
+// Streaming States
+// ============================================
+.streaming-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 16px;
+  background: $text-primary;
+  animation: blink 1s infinite;
+  margin-left: 2px;
+  vertical-align: middle;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.streaming-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+}
+
+.streaming-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: $text-tertiary;
+  animation: pulse 1.4s ease-in-out infinite;
+
+  &:nth-child(1) { animation-delay: 0s; }
+  &:nth-child(2) { animation-delay: 0.2s; }
+  &:nth-child(3) { animation-delay: 0.4s; }
+}
+
+@keyframes pulse {
+  0%, 60%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// ============================================
+// Message Error
+// ============================================
+.message-error {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #FEF2F2;
+  color: #DC2626;
+  border-radius: 8px;
+  font-size: $font-size-sm;
+  border: 1px solid #FECACA;
+}
+
+// ============================================
+// Input Area - ChatGPT Style
+// ============================================
+.chat-input-container {
+  position: relative;
+  padding: $spacing-md;
+  background: $bg-primary;
+  border-top: 1px solid $border-primary;
+
+  .input-wrapper {
+    max-width: $content-max-width;
+    margin: 0 auto;
+    position: relative;
+  }
+}
+
+.input-field-wrapper {
+  position: relative;
+  background: $input-bg;
+  border: 1px solid $input-border;
+  border-radius: $border-radius-md;
+  padding: 8px 48px 8px 16px;
+  transition: border-color $transition-normal, box-shadow $transition-normal;
+
+  &:focus-within {
+    border-color: $input-focus;
+    box-shadow: 0 0 0 2px rgba(16, 163, 127, 0.1);
+  }
+}
+
+.chat-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  resize: none;
+  font-family: inherit;
+  font-size: $font-size-base;
+  line-height: 1.5;
+  color: $text-primary;
+  outline: none;
+  min-height: 24px;
+  max-height: 200px;
+  overflow-y: auto;
+
+  &::placeholder {
+    color: $text-tertiary;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  // Remove default focus outline
+  &:focus {
+    outline: none;
+  }
+}
+
+.send-button {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 32px;
+  height: 32px;
+  background: $accent-primary;
+  border: none;
+  border-radius: $border-radius-sm;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background $transition-normal, opacity $transition-normal;
+
+  &:hover:not(:disabled) {
+    background: $accent-hover;
+  }
+
+  &:disabled {
+    background: $border-primary;
+    cursor: not-allowed;
+  }
+
+  // Icon styling
+  svg {
+    width: 16px !important;
+    height: 16px !important;
+    min-width: 16px;
+    flex-shrink: 0;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $accent-primary;
+    outline-offset: 2px;
+  }
+}
+
+.input-error {
+  position: absolute;
+  bottom: -1.5rem;
+  left: 0;
+  color: #DC2626;
+  font-size: $font-size-sm;
+}
+
+// ============================================
+// Responsive Design
+// ============================================
+
+// Desktop (default) - Already set above
+
+// Tablet
+@media (max-width: $breakpoint-tablet) {
+  .chat-transcript {
+    padding: 20px;
+  }
+
+  .transcript-content {
+    max-width: 100%;
+  }
+}
+
+// Mobile
+@media (max-width: $breakpoint-mobile) {
+  .chat-header {
+    height: 48px;
+    padding: 0 12px;
+
+    h1 {
+      font-size: $font-size-sm;
+    }
+
+    a {
+      padding: 0.375rem 0.75rem;
+      font-size: $font-size-xs;
+    }
+  }
+
+  .chat-transcript {
+    padding: 16px 12px;
+  }
+
+  .chat-input-container {
+    padding: 12px;
+  }
+
+  .input-field-wrapper {
+    padding: 8px 40px 8px 12px;
+    border-radius: $border-radius-lg;
+  }
+
+  .send-button {
+    width: 28px;
+    height: 28px;
+    right: 6px;
+    bottom: 6px;
+
+    svg {
+      width: 14px !important;
+      height: 14px !important;
+      min-width: 14px;
+    }
+  }
+
+  .chat-message {
+    margin-bottom: 1rem;
+  }
+
+  .user-message .message-content {
+    padding: 10px 14px;
+    border-radius: $border-radius-lg;
+  }
+
+  .suggestion-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .scroll-to-bottom {
+    bottom: 80px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+
+    svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+}
+
+// Small Mobile
+@media (max-width: 374px) {
+  .chat-transcript {
+    padding: 12px 8px;
+  }
+
+  .message-content {
+    font-size: $font-size-sm;
+  }
+}

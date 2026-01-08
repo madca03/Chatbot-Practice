@@ -1,0 +1,1000 @@
+Run ID: 46ef7d62-b7e6-42a5-a8e2-0ab56e7fbada
+Timestamp: 2026-01-07_21-04-05
+Total Chunks: 199
+================================================================================
+
+Chunk #1
+ClassName: RunStartedEvent
+Data: RunStartedEvent(created_at=1767790862, event='RunStarted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None, model='z-ai/glm-4.7', model_provider='OpenRouter')
+--------------------------------------------------------------------------------
+
+Chunk #2
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #3
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='The', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #4
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' user is asking about', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #5
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' Mark Allen Agaton', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #6
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='. I should', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #7
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' search for information about', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #8
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' this person to provide', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #9
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' an', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #10
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' accurate answer. Let', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #11
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' me search for this', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #12
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790864, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' name.', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #13
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790865, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #14
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767790865, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767790863-pwy2X5K11iMPov7eAij3', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #15
+ClassName: ToolCallStartedEvent
+Data: ToolCallStartedEvent(created_at=1767790865, event='ToolCallStarted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None, tool=ToolExecution(tool_call_id='call_b51b189210644f06a6da72df', tool_name='search_web', tool_args={'query': 'Mark Allen Agaton'}, tool_call_error=None, result=None, metrics=None, child_run_id=None, stop_after_tool_call=False, created_at=1767790865, requires_confirmation=None, confirmed=None, confirmation_note=None, requires_user_input=None, user_input_schema=None, answered=None, external_execution_required=None))
+--------------------------------------------------------------------------------
+
+Chunk #16
+ClassName: ToolCallCompletedEvent
+Data: ToolCallCompletedEvent(created_at=1767790897, event='ToolCallCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='search_web(query=Mark Allen Agaton) completed in 31.8982s. ', tool=ToolExecution(tool_call_id='call_b51b189210644f06a6da72df', tool_name='search_web', tool_args={'query': 'Mark Allen Agaton'}, tool_call_error=False, result='Answer: Mark Allen Agaton is affiliated with the University of the Philippines System, Quezon City (UPD). He has contributed to research in electrical and electronics engineering, including a publication on power optimization of a 0.5V 0.286-to-18MHz ADPLL in 65nm CMOS process.\n\nSources:\n', metrics=Metrics(input_tokens=0, output_tokens=0, total_tokens=0, cost=None, audio_input_tokens=0, audio_output_tokens=0, audio_total_tokens=0, cache_read_tokens=0, cache_write_tokens=0, reasoning_tokens=0, timer=None, time_to_first_token=None, duration=None, provider_metrics=None, additional_metrics=None), child_run_id=None, stop_after_tool_call=False, created_at=1767790897, requires_confirmation=None, confirmed=None, confirmation_note=None, requires_user_input=None, user_input_schema=None, answered=None, external_execution_required=None), images=None, videos=None, audio=None)
+--------------------------------------------------------------------------------
+
+Chunk #17
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #18
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='The', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #19
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' search', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #20
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' results provide some basic', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #21
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' information about Mark Allen', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #22
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' Agaton, indicating', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #23
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=" he's affiliated with", model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #24
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' the University of the', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #25
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' Philippines System and has', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #26
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' done', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #27
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' research in electrical and', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #28
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' electronics engineering,', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #29
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' specifically in AD', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #30
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='PLL (All', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #31
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='-Digital Phase', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #32
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='-Locked Loop)', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #33
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' power', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #34
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' optimization. Let me', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #35
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' search for more specific', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #36
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' and', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #37
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' comprehensive', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #38
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' information about him', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #39
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791016, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='.', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #40
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791017, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #41
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791017, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791011-0z3Eyw9xj8wYHASgkNgB', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #42
+ClassName: ToolCallStartedEvent
+Data: ToolCallStartedEvent(created_at=1767791017, event='ToolCallStarted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None, tool=ToolExecution(tool_call_id='call_a10c8075455f4d5cb47af0f2', tool_name='search_web', tool_args={'query': '"Mark Allen Agaton" University of the Philippines research publications'}, tool_call_error=None, result=None, metrics=None, child_run_id=None, stop_after_tool_call=False, created_at=1767791017, requires_confirmation=None, confirmed=None, confirmation_note=None, requires_user_input=None, user_input_schema=None, answered=None, external_execution_required=None))
+--------------------------------------------------------------------------------
+
+Chunk #43
+ClassName: ToolCallCompletedEvent
+Data: ToolCallCompletedEvent(created_at=1767791028, event='ToolCallCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='search_web(query=...) completed in 11.4186s. ', tool=ToolExecution(tool_call_id='call_a10c8075455f4d5cb47af0f2', tool_name='search_web', tool_args={'query': '"Mark Allen Agaton" University of the Philippines research publications'}, tool_call_error=False, result='Answer: Mark Allen Agaton is affiliated with the University of the Philippines System, Quezon City (UPD), specifically in the Electrical and Electronics Engineering Institute as a lecturer. His research publications include at least three works listed on ResearchGate. \n\nHis research interests and publications cover topics such as:\n- Real options approach to energy investments in the Philippines, including renewable energy and coal investments.\n- Socio-economic and environmental analyses related to sustainable public transport and solar irrigation systems in the Philippines.\n- Green hydrogen production and utilization prospects and challenges in the Philippines.\n- Studies on sustainable agriculture using solar irrigation for small-scale farmers.\n- Contributions to systematic reviews on waste-to-energy technologies in a circular economy.\n- Research on land suitability for renewable energy solutions like solar power in the Philippines.\n\nSome specific publications and contributions include:\n- "Will a Geopolitical Conflict Accelerate Energy Transition in Oil-Importing Countries? A Case Study of the Philippines from a Real Options Perspective" (2022).\n- "Socio-Economic and Environmental Analyses of Solar Irrigation Systems for Sustainable Agricultural Production" (2022).\n- "Progress in Socioeconomic and Environmental Impacts of Waste-to-Energy Technologies in a Circular Economy: A Systematic Review" (2025).\n- "Opportunities for Production and Utilization of Green Hydrogen in the Philippines."\n\nHis email contact at UPD is mark.allen.agaton@eee.upd.edu.ph.\n\nFor more detailed access to his publications, some are available on ResearchGate and other academic repositories linked to the University of the Philippines and related journals.\n\nSources:\n', metrics=Metrics(input_tokens=0, output_tokens=0, total_tokens=0, cost=None, audio_input_tokens=0, audio_output_tokens=0, audio_total_tokens=0, cache_read_tokens=0, cache_write_tokens=0, reasoning_tokens=0, timer=None, time_to_first_token=None, duration=None, provider_metrics=None, additional_metrics=None), child_run_id=None, stop_after_tool_call=False, created_at=1767791028, requires_confirmation=None, confirmed=None, confirmation_note=None, requires_user_input=None, user_input_schema=None, answered=None, external_execution_required=None), images=None, videos=None, audio=None)
+--------------------------------------------------------------------------------
+
+Chunk #44
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #45
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='This', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #46
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' search', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #47
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' gives', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #48
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' me much more detailed', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #49
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' information about Mark Allen', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #50
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' Agaton. He', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #51
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' appears to be an', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #52
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' academic researcher', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #53
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' and lecturer at the', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #54
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' University of the Philippines', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #55
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=', with', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #56
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' research interests in energy', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #57
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' systems', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #58
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=', renewable energy,', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #59
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' sustainable', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #60
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' development, and environmental', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #61
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' economics', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #62
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='. He', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #63
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' has published', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #64
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' various', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #65
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' papers on topics like', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #66
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=':\n\n', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #67
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='- Real options approach', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #68
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791036, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' to energy investments\n', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #69
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='- Solar', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #70
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' irrigation systems\n-', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #71
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' Green hydrogen production\n', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #72
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='- Waste-to-energy', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #73
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' technologies\n- Soc', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #74
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='io-economic and environmental', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #75
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' analyses\n\nThe', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #76
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' search results provide', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #77
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' specific publication', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #78
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' titles and his', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #79
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' institutional', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #80
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' affiliation. I', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #81
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' should provide', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #82
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' a comprehensive summary of', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #83
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' what', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #84
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791037, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content=' I found.', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #85
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Based on my', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #86
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' search results, Mark', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #87
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Allen Agaton is', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #88
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' an academic researcher and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #89
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' lecturer affiliated', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #90
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' with the University', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #91
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' of the Philippines System', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #92
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' (', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #93
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='UPD).', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #94
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=" Here's what I", workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #95
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' found about', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #96
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' him:\n\n**Ac', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #97
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='ademic Position:**\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #98
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- Lect', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #99
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='urer at the Electrical', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #100
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' and Electronics Engineering Institute', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #101
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' (EEEI', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #102
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=') at the University', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #103
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' of the Philippines,', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #104
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Diliman (', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #105
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Quezon City)\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #106
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- His institutional', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #107
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' email is mark', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #108
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.allen.agaton', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #109
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791038, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='@eee.upd', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #110
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='.edu.ph\n\n**', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #111
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Research Focus', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #112
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':**\nHis', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #113
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' work primarily focuses on', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #114
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' energy systems, renewable', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #115
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' energy, and sustainable', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #116
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' development in', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #117
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the Philippines. His', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #118
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' research interests include:\n\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #119
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- Energy', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #120
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' economics', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #121
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' and policy\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #122
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- Real options analysis', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #123
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' for energy investments\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #124
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- Renewable energy technologies', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #125
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' (solar,', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #126
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' hydrogen)\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #127
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- Sustainable', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #128
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' agriculture and irrigation', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #129
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #130
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='- Waste-to-energy', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #131
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' technologies\n- Circular', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #132
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791039, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' economy applications', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #133
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='\n- Environmental and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #134
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' socio-economic impact', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #135
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' assessments\n\n**Not', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #136
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='able Publications:**\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #137
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Some of his research', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #138
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' contributions', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #139
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' include:\n\n1.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #140
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' "Will a Ge', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #141
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='opolitical Conflict Acceler', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #142
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='ate Energy Transition in', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #143
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Oil-Importing', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #144
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Countries? A Case', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #145
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Study of the Philippines', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #146
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' from a Real Options', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #147
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Perspective" (202', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #148
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='2)\n2.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #149
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' "Socio-E', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #150
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='conomic and Environmental Anal', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #151
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='yses of Solar Irr', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #152
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791040, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='igation Systems for Sustainable', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #153
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Agricultural Production" (', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #154
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='2022)\n3', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #155
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='. "Progress in', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #156
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Socioeconomic', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #157
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' and Environmental Impacts', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #158
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' of Waste-to-E', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #159
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='nergy Technologies in a', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #160
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Circular Economy: A', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #161
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Systematic Review"', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #162
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' (2025)\n', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #163
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='4. Research', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #164
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' on green', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #165
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' hydrogen production and utilization', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #166
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' prospects in the Philippines', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #167
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='\n5. Studies', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #168
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' on land suitability for', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #169
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' renewable energy solutions like', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #170
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' solar power\n\n**', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #171
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791041, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Professional', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #172
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Activity', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #173
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=':**\nHe', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #174
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' has multiple publications available', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #175
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' on ResearchGate and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #176
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' contributes to academic research', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #177
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' aimed', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #178
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' at addressing energy transition', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #179
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' challenges in', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #180
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the Philippines and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #181
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Southeast', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #182
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' Asia.\n\nHis work', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #183
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' appears to be particularly', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #184
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' relevant to developing', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #185
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' countries', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #186
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' facing', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #187
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' energy security', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #188
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' and', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #189
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' sustainability challenges, with', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #190
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791042, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' a focus on practical', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #191
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' applications', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #192
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' of', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #193
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' renewable energy technologies in', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #194
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' the Philippine', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #195
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=' context.', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #196
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #197
+ClassName: RunContentEvent
+Data: RunContentEvent(created_at=1767791043, event='RunContent', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='', workflow_agent=False, content_type='str', reasoning_content='', model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, citations=None, response_audio=None, image=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None)
+--------------------------------------------------------------------------------
+
+Chunk #198
+ClassName: RunContentCompletedEvent
+Data: RunContentCompletedEvent(created_at=1767791043, event='RunContentCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content=None)
+--------------------------------------------------------------------------------
+
+Chunk #199
+ClassName: RunCompletedEvent
+Data: RunCompletedEvent(created_at=1767791043, event='RunCompleted', agent_id='sampleappagent', agent_name='SampleAppAgent', run_id='fefeed0d-b1c5-4ae1-865f-a10938b947f9', parent_run_id=None, session_id='58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', workflow_id=None, workflow_run_id=None, step_id=None, step_name=None, step_index=None, tools=None, content='Based on my search results, Mark Allen Agaton is an academic researcher and lecturer affiliated with the University of the Philippines System (UPD). Here\'s what I found about him:\n\n**Academic Position:**\n- Lecturer at the Electrical and Electronics Engineering Institute (EEEI) at the University of the Philippines, Diliman (Quezon City)\n- His institutional email is mark.allen.agaton@eee.upd.edu.ph\n\n**Research Focus:**\nHis work primarily focuses on energy systems, renewable energy, and sustainable development in the Philippines. His research interests include:\n\n- Energy economics and policy\n- Real options analysis for energy investments\n- Renewable energy technologies (solar, hydrogen)\n- Sustainable agriculture and irrigation\n- Waste-to-energy technologies\n- Circular economy applications\n- Environmental and socio-economic impact assessments\n\n**Notable Publications:**\nSome of his research contributions include:\n\n1. "Will a Geopolitical Conflict Accelerate Energy Transition in Oil-Importing Countries? A Case Study of the Philippines from a Real Options Perspective" (2022)\n2. "Socio-Economic and Environmental Analyses of Solar Irrigation Systems for Sustainable Agricultural Production" (2022)\n3. "Progress in Socioeconomic and Environmental Impacts of Waste-to-Energy Technologies in a Circular Economy: A Systematic Review" (2025)\n4. Research on green hydrogen production and utilization prospects in the Philippines\n5. Studies on land suitability for renewable energy solutions like solar power\n\n**Professional Activity:**\nHe has multiple publications available on ResearchGate and contributes to academic research aimed at addressing energy transition challenges in the Philippines and Southeast Asia.\n\nHis work appears to be particularly relevant to developing countries facing energy security and sustainability challenges, with a focus on practical applications of renewable energy technologies in the Philippine context.', content_type='str', reasoning_content="The user is asking about Mark Allen Agaton. I should search for information about this person to provide an accurate answer. Let me search for this name.The search results provide some basic information about Mark Allen Agaton, indicating he's affiliated with the University of the Philippines System and has done research in electrical and electronics engineering, specifically in ADPLL (All-Digital Phase-Locked Loop) power optimization. Let me search for more specific and comprehensive information about him.This search gives me much more detailed information about Mark Allen Agaton. He appears to be an academic researcher and lecturer at the University of the Philippines, with research interests in energy systems, renewable energy, sustainable development, and environmental economics. He has published various papers on topics like:\n\n- Real options approach to energy investments\n- Solar irrigation systems\n- Green hydrogen production\n- Waste-to-energy technologies\n- Socio-economic and environmental analyses\n\nThe search results provide specific publication titles and his institutional affiliation. I should provide a comprehensive summary of what I found.", citations=None, model_provider_data={'id': 'gen-1767791029-U8FPhXiTtQOpDYRJn4gH', 'model_extra': {'provider': 'Novita'}}, images=None, videos=None, audio=None, response_audio=None, references=None, additional_input=None, reasoning_steps=None, reasoning_messages=None, metadata=None, metrics=Metrics(input_tokens=1324, output_tokens=605, total_tokens=1929, cost=0.0017814419999999998, audio_input_tokens=0, audio_output_tokens=0, audio_total_tokens=0, cache_read_tokens=298, cache_write_tokens=0, reasoning_tokens=299, timer=<agno.utils.timer.Timer object at 0x105d72120>, time_to_first_token=166.30666516697966, duration=180.99362704204395, provider_metrics=None, additional_metrics=None), session_state={'current_session_id': '58b012b4-8149-46a8-a2ce-a7ad8d5d8c9d', 'current_run_id': 'fefeed0d-b1c5-4ae1-865f-a10938b947f9'})
+--------------------------------------------------------------------------------
+

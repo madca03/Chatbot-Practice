@@ -1,0 +1,61 @@
+/**
+ * ChatLayout Component Styles
+ * Main layout wrapper for chat interfaces
+ */
+
+@use '../../styles/variables' as *;
+
+.chat-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  background: $bg-primary;
+
+  &__content {
+    flex: 1;
+    overflow-y: auto;
+    padding: $spacing-lg;
+    background: $bg-primary;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__input {
+    position: relative;
+    padding: $spacing-md;
+    background: $bg-primary;
+    border-top: 1px solid $border-primary;
+  }
+}
+
+// Responsive design
+@media (max-width: $breakpoint-tablet) {
+  .chat-layout {
+    &__content {
+      padding: 20px;
+    }
+  }
+}
+
+@media (max-width: $breakpoint-mobile) {
+  .chat-layout {
+    &__content {
+      padding: 16px 12px;
+    }
+
+    &__input {
+      padding: 12px;
+    }
+  }
+}
+
+@media (max-width: 374px) {
+  .chat-layout {
+    &__content {
+      padding: 12px 8px;
+    }
+  }
+}

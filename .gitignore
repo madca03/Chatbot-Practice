@@ -1,0 +1,60 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments and env files
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.envrc
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs
+logs/
+*.log
+
+# Test/coverage caches
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+.cache/
+.mypy_cache/
+.pytype/
+
+# Editors/IDEs
+.idea/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Linters
+.ruff_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/state.json
+
+# Databases (local/dev)
+*.db
+*.sqlite3
+agno.db
+
+# Node (if present)
+node_modules/
