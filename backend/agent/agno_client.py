@@ -8,6 +8,9 @@ from agno.models.openrouter import OpenRouter
 from agent.linkup_tools import search_web
 from config import settings
 
+from agno.models.openai.like import OpenAILike
+from agno.models.openai import OpenAIChat
+
 logger = logging.getLogger(__name__)
 
 
@@ -19,7 +22,6 @@ def get_agno_client() -> Agent:
     # Initialize model based on provider
     if provider == "openai" or provider == "openai-compatible":
         # Use OpenAI-compatible provider (z.ai)
-        from agno.models.openai.like import OpenAILike
 
         # Use ZAI_API_KEY if set, otherwise fall back to AGNO_API_KEY
         api_key = settings.zai_api_key or settings.agno_api_key
