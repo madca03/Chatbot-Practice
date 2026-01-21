@@ -3,7 +3,7 @@
  * Enhanced with centered layout and suggestion cards
  */
 import { useEffect, useRef, useState, useCallback } from 'react';
-import type { Message } from '../types/chat';
+import type { Message } from '../chatTypes';
 import { ChatMessage } from './ChatMessage';
 import '../styles/chat.scss';
 

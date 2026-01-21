@@ -1,5 +1,6 @@
 /**
  * TypeScript types for chat messages and SSE events
+ * Updated with conversation history types
  */
 
 export type MessageSender = 'user' | 'ai';
@@ -32,6 +33,7 @@ export interface ChatState {
   messages: Message[];
   isStreaming: boolean;
   currentRunId: string | null;
+  currentConversationId: string | null;
   error: string | null;
 }
 
@@ -47,7 +49,7 @@ export interface SSEToolCallEvent {
   status: 'started' | 'completed' | 'error';
   tool_name: string;
   tool_id: string | null;
-  tool_args?: Record<string, any>;
+  tool_args?: any;
   result?: string;
   error?: string;
   messageOrder: number;
@@ -65,6 +67,7 @@ export interface SSEErrorEvent {
 // API Request/Response types
 export interface ChatRequest {
   prompt: string;
+  conversation_id?: string;
 }
 
 export interface ChatResponse {
@@ -72,4 +75,42 @@ export interface ChatResponse {
   stream_url: string;
   status: string;
   created_at: string;
+  conversation_id?: string;
+}
+
+// Conversation types
+export interface ConversationMessage {
+  id: string;
+  conversation_id: string;
+  run_id?: string;
+  sender: 'user' | 'ai';
+  content?: string;
+  reasoning?: string;
+  tool_calls?: ConversationToolCall[];
+  timestamp: string;
+}
+
+export interface ConversationToolCall {
+  id: string;
+  name: string;
+  status: 'started' | 'completed' | 'error';
+  input: any;
+  result?: string;
+  error?: string;
+}
+
+export type ConversationData = {
+  id: string;
+  title: string;
+  created_at: string;
+  updated_at: string;
+  messages: ConversationMessage[];
+};
+
+export interface ConversationListItem {
+  id: string;
+  title: string;
+  created_at: string;
+  updated_at: string;
+  message_count: number;
 }

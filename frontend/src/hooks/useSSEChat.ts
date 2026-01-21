@@ -9,7 +9,7 @@ import type {
   SSEToolCallEvent,
   SSEDoneEvent,
   SSEErrorEvent,
-} from '../types/chat';
+} from '../chatTypes';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
@@ -24,6 +24,9 @@ type ChatAction =
   | { type: 'COMPLETE_AI_MESSAGE' }
   | { type: 'ERROR'; payload: { error: string } }
   | { type: 'SET_RUN_ID'; payload: { runId: string } }
+  | { type: 'SET_CONVERSATION_ID'; payload: { conversationId: string | null } }
+  | { type: 'LOAD_MESSAGES'; payload: { messages: Message[] } }
+  | { type: 'RESET_MESSAGES' }
   | { type: 'RESET_STREAMING' };
 
 // Reducer for chat state management
@@ -190,6 +193,25 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         currentRunId: action.payload.runId,
       };
 
+    case 'SET_CONVERSATION_ID':
+      return {
+        ...state,
+        currentConversationId: action.payload.conversationId,
+      };
+
+    case 'LOAD_MESSAGES':
+      return {
+        ...state,
+        messages: action.payload.messages,
+      };
+
+    case 'RESET_MESSAGES':
+      return {
+        ...state,
+        messages: [],
+        error: null,
+      };
+
     case 'RESET_STREAMING':
       return {
         ...state,
@@ -206,6 +228,7 @@ const initialState: ChatState = {
   messages: [],
   isStreaming: false,
   currentRunId: null,
+  currentConversationId: null,
   error: null,
 };
 
@@ -238,7 +261,10 @@ export function useSSEChat() {
       const response = await fetch(`${API_URL}/api/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ prompt }),
+        body: JSON.stringify({
+          prompt,
+          conversation_id: state.currentConversationId || undefined,
+        }),
       });
 
       if (!response.ok) {
@@ -248,12 +274,22 @@ export function useSSEChat() {
       const data = await response.json();
       const runId = data.run_id;
 
+      // Update conversation ID if this is the first message in a new conversation
+      if (data.conversation_id && !state.currentConversationId) {
+        dispatch({ type: 'SET_CONVERSATION_ID', payload: { conversationId: data.conversation_id } });
+      }
+
       // Start AI message
       dispatch({ type: 'START_AI_MESSAGE', payload: { id: runId } });
       dispatch({ type: 'SET_RUN_ID', payload: { runId } });
 
-      // Open SSE connection
-      const eventSource = new EventSource(`${API_URL}${data.stream_url}`);
+      // Open SSE connection with conversation_id
+      const streamUrl = new URL(`${API_URL}${data.stream_url}`);
+      if (data.conversation_id) {
+        streamUrl.searchParams.set('conversation_id', data.conversation_id);
+      }
+
+      const eventSource = new EventSource(streamUrl.toString());
       eventSourceRef.current = eventSource;
 
       // Handle chunk events
@@ -367,10 +403,30 @@ export function useSSEChat() {
     }
   };
 
+  // Set the current conversation ID
+  const setCurrentConversationId = (conversationId: string | null) => {
+    dispatch({ type: 'SET_CONVERSATION_ID', payload: { conversationId } });
+  };
+
+  // Load messages from a conversation
+  const loadMessages = (messages: Message[]) => {
+    dispatch({ type: 'LOAD_MESSAGES', payload: { messages } });
+  };
+
+  // Reset all messages (for new chat)
+  const resetMessages = () => {
+    dispatch({ type: 'RESET_MESSAGES' });
+    dispatch({ type: 'SET_CONVERSATION_ID', payload: { conversationId: null } });
+  };
+
   return {
     messages: state.messages,
     isStreaming: state.isStreaming,
     error: state.error,
+    currentConversationId: state.currentConversationId,
     sendMessage,
+    setCurrentConversationId,
+    loadMessages,
+    resetMessages,
   };
 }

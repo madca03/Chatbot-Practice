@@ -5,7 +5,7 @@
 import ReactMarkdown from 'react-markdown';
 import { useState } from 'react';
 import classNames from 'classnames';
-import type { Message, ToolCall } from '../types/chat';
+import type { Message } from '../chatTypes';
 import '../styles/chat.scss';
 
 interface Props {

@@ -1,5 +1,6 @@
 """Backend configuration using Pydantic BaseSettings"""
 from typing import List
+from urllib.parse import quote_plus
 from pydantic_settings import BaseSettings
 
 
@@ -36,6 +37,13 @@ class Settings(BaseSettings):
     # Debug Mode
     debug_mode: bool = False
 
+    # PostgreSQL Database Configuration
+    postgres_host: str = "localhost"
+    postgres_port: int = 5432
+    postgres_user: str = "postgres"
+    postgres_password: str = ""
+    postgres_db: str = "chatbot_db"
+
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
         # Convert DEBUG_MODE string to boolean
@@ -52,6 +60,12 @@ class Settings(BaseSettings):
     def cors_origins(self) -> List[str]:
         """Parse comma-separated origins into list"""
         return [origin.strip() for origin in self.allowed_origins.split(",")]
+
+    @property
+    def database_url(self) -> str:
+        """Build PostgreSQL database URL with URL-encoded password"""
+        encoded_password = quote_plus(self.postgres_password)
+        return f"postgresql+asyncpg://{self.postgres_user}:{encoded_password}@{self.postgres_host}:{self.postgres_port}/{self.postgres_db}"
     
     class Config:
         env_file = ".env"

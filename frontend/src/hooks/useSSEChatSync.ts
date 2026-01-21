@@ -5,12 +5,11 @@ import { useReducer, useEffect, useRef } from 'react';
 import type {
   ChatState,
   Message,
-  SSEChunkEvent,
   SSEToolCallEvent,
   SSEDoneEvent,
   SSEErrorEvent,
   ToolCall,
-} from '../types/chat';
+} from '../chatTypes';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
@@ -26,6 +25,9 @@ type ChatAction =
   | { type: 'COMPLETE_AI_MESSAGE' }
   | { type: 'ERROR'; payload: { error: string } }
   | { type: 'SET_RUN_ID'; payload: { runId: string } }
+  | { type: 'SET_CONVERSATION_ID'; payload: { conversationId: string | null } }
+  | { type: 'LOAD_MESSAGES'; payload: { messages: Message[] } }
+  | { type: 'RESET_MESSAGES' }
   | { type: 'RESET_STREAMING' };
 
 // Reducer for chat state management
@@ -209,6 +211,25 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
         currentRunId: null,
       };
 
+    case 'SET_CONVERSATION_ID':
+      return {
+        ...state,
+        currentConversationId: action.payload.conversationId,
+      };
+
+    case 'LOAD_MESSAGES':
+      return {
+        ...state,
+        messages: action.payload.messages,
+      };
+
+    case 'RESET_MESSAGES':
+      return {
+        ...state,
+        messages: [],
+        error: null,
+      };
+
     default:
       return state;
   }
@@ -218,6 +239,7 @@ const initialState: ChatState = {
   messages: [],
   isStreaming: false,
   currentRunId: null,
+  currentConversationId: null,
   error: null,
 };
 
@@ -369,10 +391,30 @@ export function useSSEChatSync() {
     }
   };
 
+  // Set the current conversation ID
+  const setCurrentConversationId = (conversationId: string | null) => {
+    dispatch({ type: 'SET_CONVERSATION_ID', payload: { conversationId } });
+  };
+
+  // Load messages from a conversation
+  const loadMessages = (messages: Message[]) => {
+    dispatch({ type: 'LOAD_MESSAGES', payload: { messages } });
+  };
+
+  // Reset all messages (for new chat)
+  const resetMessages = () => {
+    dispatch({ type: 'RESET_MESSAGES' });
+    dispatch({ type: 'SET_CONVERSATION_ID', payload: { conversationId: null } });
+  };
+
   return {
     messages: state.messages,
     isStreaming: state.isStreaming,
     error: state.error,
+    currentConversationId: state.currentConversationId,
     sendMessage,
+    setCurrentConversationId,
+    loadMessages,
+    resetMessages,
   };
 }
