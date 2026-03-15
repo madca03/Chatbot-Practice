@@ -17,7 +17,7 @@ export function ChatHeader({ navigationTo, navigationLabel }: ChatHeaderProps) {
   return (
     <header className={styles['chat-header']}>
       <div className={styles['chat-header__content']}>
-        <h1 className={styles['chat-header__title']}>Agno</h1>
+        <h1 className={styles['chat-header__title']}>Aria</h1>
         <div className={styles['chat-header__actions']}>
           <ThemeToggle />
           <Link

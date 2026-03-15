@@ -6,6 +6,7 @@ from agno.agent import Agent
 from agno.models.openrouter import OpenRouter
 
 from agent.linkup_tools import search_web
+from agent.prompt import SYSTEM_PROMPT
 from config import settings
 
 from agno.models.openai.like import OpenAILike
@@ -68,11 +69,11 @@ def get_agno_client() -> Agent:
         logger.info("LINKUP_API_KEY not set - Linkup search tool not enabled")
 
     agent = Agent(
-        name="SampleAppAgent",
+        name="Aria",
         model=model,
         tools=tools,
         debug_mode=settings.debug_mode,
-        instructions=settings.agno_instructions
+        instructions=SYSTEM_PROMPT
     )
 
     logger.info("Agno Agent initialized successfully")

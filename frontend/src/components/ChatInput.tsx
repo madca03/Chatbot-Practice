@@ -88,7 +88,7 @@ export function ChatInput({ onSend, isStreaming }: ChatInputProps) {
             value={prompt}
             onChange={handleChange}
             onKeyDown={handleKeyDown}
-            placeholder="Message Agno..."
+            placeholder="Message Aria..."
             disabled={isStreaming}
             rows={1}
             maxLength={2000}

@@ -120,7 +120,7 @@ export function ChatTranscript({ messages }: ChatTranscriptProps) {
       <div className="transcript-content">
         {messages.length === 0 ? (
           <div className="empty-state">
-            <h2 className="empty-state-title">Welcome to Agno</h2>
+            <h2 className="empty-state-title">Welcome to Aria</h2>
             <p className="empty-state-description">
               Start a conversation with AI. Ask questions, get explanations, or explore ideas.
             </p>
