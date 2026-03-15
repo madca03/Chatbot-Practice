@@ -115,7 +115,7 @@ async def sse_event_generator(
         # Accumulate response data for conversation saving
         accumulated_content = []
         accumulated_reasoning = []
-        accumulated_tool_calls = []
+        accumulated_tool_calls = {}  # Use dict to merge started/completed events by tool_id
 
         # Stream chunks from Agno - now using async for
         async for chunk in stream_agno_response(run.prompt, run_id):
@@ -130,7 +130,23 @@ async def sse_event_generator(
             elif chunk_type == "reasoning":
                 accumulated_reasoning.append(chunk.get("text", ""))
             elif chunk_type == "tool_call":
-                accumulated_tool_calls.append(chunk)
+                # Merge tool calls by tool_id to avoid duplicate entries
+                tool_id = chunk.get("tool_id")
+                if tool_id:
+                    if tool_id not in accumulated_tool_calls:
+                        # First time seeing this tool call, store it
+                        accumulated_tool_calls[tool_id] = chunk
+                    else:
+                        # Update existing tool call with result from completed event
+                        existing = accumulated_tool_calls[tool_id]
+                        if chunk.get("status") == "completed":
+                            existing["status"] = "completed"
+                            if chunk.get("result"):
+                                existing["result"] = chunk["result"]
+                        elif chunk.get("status") == "error":
+                            existing["status"] = "error"
+                            if chunk.get("error"):
+                                existing["error"] = chunk["error"]
 
         # Mark run as completed
         update_run_status(run_id, "completed")
@@ -146,7 +162,8 @@ async def sse_event_generator(
             try:
                 content = "".join(accumulated_content) if accumulated_content else None
                 reasoning = "".join(accumulated_reasoning) if accumulated_reasoning else None
-                tool_calls = accumulated_tool_calls if accumulated_tool_calls else None
+                # Convert dict of merged tool calls to list
+                tool_calls = list(accumulated_tool_calls.values()) if accumulated_tool_calls else None
 
                 await ConversationService.add_message(
                     session,
@@ -298,6 +315,7 @@ def sse_sync_event_generator(run_id: str, session: AsyncSession) -> Generator[st
         chunk_count = 0
         full_response = ""
         reasoning_content = ""
+        accumulated_tool_calls = {}  # Use dict to merge started/completed events by tool_id
 
         # Stream chunks from Agno using sync version
         for chunk in stream_agno_response_sync(run.prompt, run_id):
@@ -306,10 +324,29 @@ def sse_sync_event_generator(run_id: str, session: AsyncSession) -> Generator[st
             yield f"data: {chunk_data}\n\n"
 
             # Collect response content for saving to database
-            if chunk.get("type") == "content":
+            chunk_type = chunk.get("type")
+            if chunk_type == "content":
                 full_response += chunk.get("text", "")
-            elif chunk.get("type") == "reasoning":
+            elif chunk_type == "reasoning":
                 reasoning_content += chunk.get("text", "")
+            elif chunk_type == "tool_call":
+                # Merge tool calls by tool_id to avoid duplicate entries
+                tool_id = chunk.get("tool_id")
+                if tool_id:
+                    if tool_id not in accumulated_tool_calls:
+                        # First time seeing this tool call, store it
+                        accumulated_tool_calls[tool_id] = chunk
+                    else:
+                        # Update existing tool call with result from completed event
+                        existing = accumulated_tool_calls[tool_id]
+                        if chunk.get("status") == "completed":
+                            existing["status"] = "completed"
+                            if chunk.get("result"):
+                                existing["result"] = chunk["result"]
+                        elif chunk.get("status") == "error":
+                            existing["status"] = "error"
+                            if chunk.get("error"):
+                                existing["error"] = chunk["error"]
 
         # Save AI message to conversation
         try:
@@ -324,6 +361,7 @@ def sse_sync_event_generator(run_id: str, session: AsyncSession) -> Generator[st
                         from database import sync_engine
                         from models.conversation import ConversationMessage
                         import uuid
+                        import json
                         from datetime import datetime, timezone
 
                         # Create a new sync database session
@@ -336,6 +374,7 @@ def sse_sync_event_generator(run_id: str, session: AsyncSession) -> Generator[st
                                 sender="ai",
                                 content=full_response,
                                 reasoning=reasoning_content if reasoning_content else None,
+                                tool_calls=json.dumps(list(accumulated_tool_calls.values())) if accumulated_tool_calls else None,
                                 timestamp=datetime.now(timezone.utc)
                             )
                             sync_session.add(message)

@@ -16,6 +16,7 @@ export interface ToolCall {
   input?: string;
   result?: string;
   error?: string;
+  reasoning?: string;  // Thinking process specific to this tool call
 }
 
 export interface Message {
@@ -52,6 +53,13 @@ export interface SSEToolCallEvent {
   tool_args?: Record<string, any>;
   result?: string;
   error?: string;
+  messageOrder: number;
+}
+
+export interface SSEToolReasoningEvent {
+  type: 'tool_reasoning';
+  text: string;
+  tool_id: string | null;
   messageOrder: number;
 }
 

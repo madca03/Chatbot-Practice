@@ -1,6 +1,7 @@
 """Database models for conversation history"""
+import json
 from datetime import datetime
-from typing import Optional
+from typing import Optional, List, Any
 
 from sqlalchemy import DateTime, ForeignKey, String, Text, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
@@ -84,3 +85,22 @@ class ConversationMessage(Base):
         "Conversation",
         back_populates="messages"
     )
+
+    def __init__(self, **kwargs):
+        super().__init__(**kwargs)
+
+    @property
+    def tool_calls_list(self) -> Optional[List[dict]]:
+        """Deserialize tool_calls JSON string to list"""
+        if self.tool_calls is None:
+            return None
+        try:
+            return json.loads(self.tool_calls)
+        except (json.JSONDecodeError, TypeError):
+            return None
+
+    # Expose tool_calls_list as an attribute for Pydantic serialization
+    def __getattr__(self, name):
+        if name == "tool_calls_attribute":
+            return self.tool_calls_list
+        raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")

@@ -1,0 +1,758 @@
+{
+  "version": "2.7",
+  "children": [
+    {
+      "type": "frame",
+      "id": "jDAoO",
+      "x": 0,
+      "y": 0,
+      "name": "Rocket Launch Control",
+      "width": 1440,
+      "height": 920,
+      "fill": "#16171B",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ARdww",
+          "name": "Sidebar",
+          "width": 260,
+          "height": "fill_container",
+          "fill": "#1E2026",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "YitWt",
+              "name": "brand",
+              "fill": "#F4F4F5",
+              "content": "// LAUNCH OPS",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "Ip5bT",
+              "name": "section1",
+              "fill": "#71717A",
+              "content": "NAVIGATION",
+              "fontFamily": "Roboto Mono",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "jU47I",
+              "name": "nav1",
+              "fill": "#232529",
+              "cornerRadius": 4,
+              "padding": [
+                10,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IbuMA",
+                  "name": "nav1t",
+                  "fill": "#22C55E",
+                  "content": "Mission Dashboard",
+                  "fontFamily": "Roboto Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "N11fV",
+              "name": "nav2",
+              "fill": "#1E2026",
+              "cornerRadius": 4,
+              "padding": [
+                10,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "99ymF",
+                  "name": "nav2t",
+                  "fill": "#F4F4F5",
+                  "content": "Launch Calendar",
+                  "fontFamily": "Roboto Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Nm7Om",
+              "name": "nav3",
+              "fill": "#1E2026",
+              "cornerRadius": 4,
+              "padding": [
+                10,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HymEM",
+                  "name": "nav3t",
+                  "fill": "#F4F4F5",
+                  "content": "Vehicle Fleet",
+                  "fontFamily": "Roboto Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bOxx4",
+              "name": "nav4",
+              "fill": "#1E2026",
+              "cornerRadius": 4,
+              "padding": [
+                10,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jHo1y",
+                  "name": "nav4t",
+                  "fill": "#F4F4F5",
+                  "content": "Telemetry Alerts",
+                  "fontFamily": "Roboto Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FLSXa",
+          "name": "Main",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#16171B",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "nJveJ",
+              "name": "top",
+              "width": "fill_container",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w9PF1",
+                  "name": "titleBlock",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jNchX",
+                      "name": "title",
+                      "fill": "#F4F4F5",
+                      "content": "Rocket Launch Management Console",
+                      "fontFamily": "Space Grotesk",
+                      "fontSize": 30,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "2lf5s",
+                      "name": "subtitle",
+                      "fill": "#71717A",
+                      "content": "Real-time command center for missions, vehicles, and countdown operations.",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1HKXX",
+                  "name": "actionRow",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pbSCo",
+                      "name": "btn1",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "padding": [
+                        10,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JevIu",
+                          "name": "btn1t",
+                          "fill": "#22C55E",
+                          "content": "+ Schedule Launch",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YInPN",
+                      "name": "btn2",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "padding": [
+                        10,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FKmxI",
+                          "name": "btn2t",
+                          "fill": "#F4F4F5",
+                          "content": "Sync Telemetry",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jOhqk",
+              "name": "kpiRow",
+              "width": "fill_container",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8L0xh",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "fill": "#1E2026",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e3Vyw",
+                      "name": "card1Label",
+                      "fill": "#71717A",
+                      "content": "// ACTIVE MISSIONS",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jEgjq",
+                      "name": "card1Value",
+                      "fill": "#F4F4F5",
+                      "content": "07",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 34,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n4L7L",
+                      "name": "card1Sub",
+                      "fill": "#22C55E",
+                      "content": "+2 in final integration",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IRklT",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "fill": "#1E2026",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TRhKE",
+                      "name": "card2Label",
+                      "fill": "#71717A",
+                      "content": "// NEXT LAUNCH T-",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dC9xl",
+                      "name": "card2Value",
+                      "fill": "#F4F4F5",
+                      "content": "19:42:11",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "S2zJY",
+                      "name": "card2Sub",
+                      "fill": "#22C55E",
+                      "content": "Aquila IX / LC-39A",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eSCNV",
+                  "name": "card3",
+                  "width": "fill_container",
+                  "fill": "#1E2026",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U5o81",
+                      "name": "card3Label",
+                      "fill": "#71717A",
+                      "content": "// FLEET AVAILABILITY",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JnFTw",
+                      "name": "card3Value",
+                      "fill": "#F4F4F5",
+                      "content": "91%",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 34,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qg2Pt",
+                      "name": "card3Sub",
+                      "fill": "#F59E0B",
+                      "content": "1 vehicle in maintenance",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "73tzX",
+              "name": "contentRow",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zoTqT",
+                  "name": "launchPanel",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#1E2026",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kCa2f",
+                      "name": "launchTitle",
+                      "fill": "#F4F4F5",
+                      "content": "// UPCOMING LAUNCH MANIFEST",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1XYNk",
+                      "name": "launchHeader",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cq3oj",
+                          "name": "h1",
+                          "fill": "#71717A",
+                          "content": "MISSION",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aq1TQ",
+                          "name": "h2",
+                          "fill": "#71717A",
+                          "content": "VEHICLE",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J1HuH",
+                          "name": "h3",
+                          "fill": "#71717A",
+                          "content": "WINDOW (UTC)",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8fHQ6",
+                          "name": "h4",
+                          "fill": "#71717A",
+                          "content": "STATUS",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qK3PI",
+                      "name": "row1",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "gap": 14,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "APNN8",
+                          "name": "r1c1",
+                          "fill": "#F4F4F5",
+                          "content": "Aquila IX",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zw6XD",
+                          "name": "r1c2",
+                          "fill": "#F4F4F5",
+                          "content": "Raptor Heavy",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YjGix",
+                          "name": "r1c3",
+                          "fill": "#F4F4F5",
+                          "content": "2026-02-14 06:30",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tX1hk",
+                          "name": "r1c4",
+                          "fill": "#22C55E",
+                          "content": "GO/NO-GO",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hQJML",
+                      "name": "row2",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "gap": 14,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qyprV",
+                          "name": "r2c1",
+                          "fill": "#F4F4F5",
+                          "content": "Polaris-3",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DBjGX",
+                          "name": "r2c2",
+                          "fill": "#F4F4F5",
+                          "content": "Nova Lift",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "olYa9",
+                          "name": "r2c3",
+                          "fill": "#F4F4F5",
+                          "content": "2026-02-16 11:05",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DFpnD",
+                          "name": "r2c4",
+                          "fill": "#F59E0B",
+                          "content": "WEATHER HOLD",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4h8iF",
+                      "name": "row3",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "gap": 14,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UVPiZ",
+                          "name": "r3c1",
+                          "fill": "#F4F4F5",
+                          "content": "Orion Cargo",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fzMM5",
+                          "name": "r3c2",
+                          "fill": "#F4F4F5",
+                          "content": "Atlas-X",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zMBNW",
+                          "name": "r3c3",
+                          "fill": "#F4F4F5",
+                          "content": "2026-02-20 03:40",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uieIS",
+                          "name": "r3c4",
+                          "fill": "#22C55E",
+                          "content": "FUELING",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kr6bC",
+                  "name": "timeline",
+                  "width": 360,
+                  "height": "fill_container",
+                  "fill": "#1E2026",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ey55m",
+                      "name": "timeTitle",
+                      "fill": "#F4F4F5",
+                      "content": "// MISSION TIMELINE",
+                      "fontFamily": "Roboto Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BEsDu",
+                      "name": "ev1",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 3,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jWz5b",
+                          "name": "ev1t",
+                          "fill": "#22C55E",
+                          "content": "T-06:00 PROP LOAD COMPLETE",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PHBzo",
+                          "name": "ev1s",
+                          "fill": "#71717A",
+                          "content": "Aquila IX • Pad Cryo Systems Nominal",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8qGJ3",
+                      "name": "ev2",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 3,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BEB12",
+                          "name": "ev2t",
+                          "fill": "#F4F4F5",
+                          "content": "T-03:30 RANGE SAFETY POLL",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0y3GT",
+                          "name": "ev2s",
+                          "fill": "#71717A",
+                          "content": "All sectors green; avionics lock achieved",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oq9Tf",
+                      "name": "ev3",
+                      "fill": "#232529",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 3,
+                      "padding": [
+                        8,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L0B1p",
+                          "name": "ev3t",
+                          "fill": "#F59E0B",
+                          "content": "T-00:10 GO/NO-GO FINAL",
+                          "fontFamily": "Roboto Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EDnlA",
+                          "name": "ev3s",
+                          "fill": "#71717A",
+                          "content": "Weather crosswinds trending at upper threshold",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

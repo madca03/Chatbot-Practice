@@ -21,7 +21,7 @@
     bottom: 0;
     background: rgba(0, 0, 0, 0.5);
     z-index: 998;
-    animation: fadeIn $transition-fast ease;
+    animation: fadeIn $transition-fast;
   }
 
   @keyframes fadeIn {
@@ -33,10 +33,19 @@
     }
   }
 
+  @keyframes fadeOut {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+
   &__sidebar {
     flex-shrink: 0;
     width: 260px;
-    transition: width $transition-normal ease, transform $transition-normal ease;
+    transition: width $transition-normal, transform $transition-normal;
     overflow: hidden;
 
     &--open {
@@ -69,7 +78,7 @@
     border-radius: 6px;
     color: $text-secondary;
     cursor: pointer;
-    transition: all $transition-fast ease;
+    transition: all $transition-fast;
     padding: 0;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 
@@ -112,7 +121,7 @@
     display: flex;
     flex-direction: column;
     min-width: 0; // Prevent flex items from overflowing
-    transition: margin-left $transition-normal ease;
+    transition: margin-left $transition-normal;
     position: relative;
 
     &--expanded {

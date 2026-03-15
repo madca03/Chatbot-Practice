@@ -1,5 +1,6 @@
 """Async streaming wrapper for Agno agent responses"""
 import logging
+from datetime import datetime
 from typing import AsyncGenerator
 
 from agno.run.agent import (
@@ -30,7 +31,7 @@ async def stream_agno_response(
 
     Yields:
         dict: Response chunks with type and content fields
-              {"type": "reasoning" | "content" | "tool_call", ..., "messageOrder": int}
+              {"type": "reasoning" | "content" | "tool_call" | "tool_reasoning", ..., "messageOrder": int}
 
     Raises:
         Exception: Re-raises any Agno errors with additional context
@@ -38,10 +39,19 @@ async def stream_agno_response(
     try:
         logger.info(f"Starting Agno async stream for run_id={run_id}")
         message_order = 0
+        active_tool_ids = set()  # Track active tool calls to separate tool reasoning
+
+        current_datetime = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        agent_prompt = (
+            f"<request>\n"
+            f"  <datetime>{current_datetime}</datetime>\n"
+            f"  <message>{prompt}</message>\n"
+            f"</request>"
+        )
 
         # Use Agno's arun method with stream=True for async streaming
         async for chunk in agno_client.arun(
-            prompt,
+            agent_prompt,
             stream=True,
             stream_events=True,
             stream_intermediate_steps=True
@@ -55,6 +65,9 @@ async def stream_agno_response(
                 tool_args = getattr(tool_execution, "tool_args", {})
                 tool_name = getattr(tool_execution, "tool_name", None)
                 tool_call_id = getattr(tool_execution, "tool_call_id", None)
+
+                if tool_call_id:
+                    active_tool_ids.add(tool_call_id)
 
                 yield {
                     "type": "tool_call",
@@ -76,6 +89,9 @@ async def stream_agno_response(
                 tool_call_id = getattr(tool_execution, "tool_call_id", None)
                 tool_result = getattr(tool_execution, "result", None)
 
+                if tool_call_id:
+                    active_tool_ids.discard(tool_call_id)
+
                 yield {
                     "type": "tool_call",
                     "status": "completed",
@@ -89,11 +105,15 @@ async def stream_agno_response(
             if isinstance(chunk, ToolCallErrorEvent):
                 message_order += 1
                 logger.debug(f"run_id={run_id} tool_error: {chunk}")
+                tool_call_id = getattr(chunk, 'tool_call_id', None)
+                if tool_call_id:
+                    active_tool_ids.discard(tool_call_id)
+
                 yield {
                     "type": "tool_call",
                     "status": "error",
                     "tool_name": getattr(chunk, 'tool_name', 'unknown'),
-                    "tool_id": getattr(chunk, 'tool_call_id', None),
+                    "tool_id": tool_call_id,
                     "error": getattr(chunk, 'error', 'Unknown error'),
                     "messageOrder": message_order,
                 }
@@ -111,7 +131,20 @@ async def stream_agno_response(
             if reasoning_text:
                 message_order += 1
                 logger.debug(f"run_id={run_id} reasoning_chunk_len={len(str(reasoning_text))}")
-                yield {"type": "reasoning", "text": str(reasoning_text), "messageOrder": message_order}
+
+                # If we have active tool calls, emit reasoning as tool_reasoning
+                # Otherwise, emit as regular reasoning
+                if active_tool_ids:
+                    # Associate with the most recent active tool
+                    active_tool_id = next(iter(active_tool_ids)) if active_tool_ids else None
+                    yield {
+                        "type": "tool_reasoning",
+                        "text": str(reasoning_text),
+                        "tool_id": active_tool_id,
+                        "messageOrder": message_order,
+                    }
+                else:
+                    yield {"type": "reasoning", "text": str(reasoning_text), "messageOrder": message_order}
 
             if text:
                 message_order += 1

@@ -7,6 +7,7 @@ import type {
   Message,
   SSEChunkEvent,
   SSEToolCallEvent,
+  SSEToolReasoningEvent,
   SSEDoneEvent,
   SSEErrorEvent,
 } from '../chatTypes';
@@ -20,6 +21,7 @@ type ChatAction =
   | { type: 'APPEND_REASONING'; payload: { text: string } }
   | { type: 'APPEND_CONTENT'; payload: { text: string } }
   | { type: 'START_TOOL_CALL'; payload: { toolCall: { id: string; name: string; input?: string } } }
+  | { type: 'APPEND_TOOL_REASONING'; payload: { toolId: string; text: string } }
   | { type: 'COMPLETE_TOOL_CALL'; payload: { toolId: string; result?: string; error?: string } }
   | { type: 'COMPLETE_AI_MESSAGE' }
   | { type: 'ERROR'; payload: { error: string } }
@@ -111,6 +113,33 @@ function chatReducer(state: ChatState, action: ChatAction): ChatState {
           {
             ...lastMessage,
             toolCalls: [...(lastMessage.toolCalls || []), newToolCall],
+          },
+        ],
+      };
+    }
+
+    case 'APPEND_TOOL_REASONING': {
+      const lastMessage = state.messages[state.messages.length - 1];
+      if (!lastMessage || lastMessage.sender !== 'ai' || !lastMessage.toolCalls) {
+        return state;
+      }
+
+      const updatedToolCalls = lastMessage.toolCalls.map((tc) =>
+        tc.id === action.payload.toolId
+          ? {
+              ...tc,
+              reasoning: (tc.reasoning || '') + action.payload.text,
+            }
+          : tc
+      );
+
+      return {
+        ...state,
+        messages: [
+          ...state.messages.slice(0, -1),
+          {
+            ...lastMessage,
+            toolCalls: updatedToolCalls,
           },
         ],
       };
@@ -337,6 +366,21 @@ export function useSSEChat() {
               payload: {
                 toolId: toolCallData.tool_id || '',
                 error: toolCallData.error,
+              },
+            });
+          }
+          return;
+        }
+
+        // Handle tool_reasoning events
+        if (data.type === 'tool_reasoning') {
+          const toolReasoningData: SSEToolReasoningEvent = data;
+          if (toolReasoningData.tool_id) {
+            dispatch({
+              type: 'APPEND_TOOL_REASONING',
+              payload: {
+                toolId: toolReasoningData.tool_id,
+                text: toolReasoningData.text,
               },
             });
           }

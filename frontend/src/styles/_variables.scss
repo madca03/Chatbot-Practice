@@ -83,9 +83,9 @@ $border-radius-lg: 16px;
 // Transitions
 // ============================================
 
-$transition-fast: 0.15s ease;
-$transition-normal: 0.2s ease;
-$transition-slow: 0.3s ease;
+$transition-fast: 0.15s ease-in-out;
+$transition-normal: 0.2s ease-in-out;
+$transition-slow: 0.3s ease-in-out;
 
 // ============================================
 // Breakpoints

@@ -1,8 +1,8 @@
 """Pydantic schemas for conversation API"""
+import json
 from datetime import datetime
-from typing import List, Optional
-
-from pydantic import BaseModel, Field
+from typing import List, Optional, Any
+from pydantic import BaseModel, Field, field_serializer, computed_field
 
 
 class ToolCallResponse(BaseModel):
@@ -23,12 +23,38 @@ class ConversationMessageResponse(BaseModel):
     sender: str
     content: Optional[str] = None
     reasoning: Optional[str] = None
-    tool_calls: Optional[List[ToolCallResponse]] = None
+    tool_calls_raw: Optional[str] = Field(None, alias="tool_calls")
     timestamp: datetime
 
     model_config = {
-        "from_attributes": True
+        "from_attributes": True,
+        "populate_by_name": True
     }
+
+    @computed_field  # type: ignore[misc]
+    @property
+    def tool_calls(self) -> Optional[List[ToolCallResponse]]:
+        """Deserialize tool_calls from database JSON string to list"""
+        if self.tool_calls_raw is None:
+            return None
+        try:
+            tool_calls_data = json.loads(self.tool_calls_raw)
+            # Convert to ToolCallResponse objects
+            # Map the database field names to expected schema names
+            result = []
+            for tc in tool_calls_data:
+                tool_call_dict = {
+                    "id": tc.get("tool_id", ""),
+                    "name": tc.get("tool_name", ""),
+                    "status": tc.get("status", ""),
+                    "input": tc.get("tool_args", {}),
+                    "result": tc.get("result"),
+                    "error": tc.get("error")
+                }
+                result.append(ToolCallResponse(**tool_call_dict))
+            return result
+        except (json.JSONDecodeError, TypeError, Exception):
+            return None
 
 
 class ConversationResponse(BaseModel):

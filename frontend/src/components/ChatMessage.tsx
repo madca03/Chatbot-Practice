@@ -134,23 +134,24 @@ export function ChatMessage(props: Props) {
             {props.message.toolCalls.map((toolCall) => {
               const isExpanded = expandedToolCallIds.has(toolCall.id);
               const hasResult = toolCall.result || toolCall.error;
+              const hasReasoning = toolCall.reasoning;
 
               return (
                 <div key={toolCall.id} className={`${blockClass}__tool-call`}>
                   <div
-                    className={`${blockClass}__tool-call-header ${hasResult ? `${blockClass}__tool-call-header--clickable` : ''}`}
-                    onClick={() => hasResult && handleToggleToolCallItem(toolCall.id)}
-                    role={hasResult ? "button" : undefined}
-                    tabIndex={hasResult ? 0 : undefined}
+                    className={`${blockClass}__tool-call-header ${(hasResult || hasReasoning) ? `${blockClass}__tool-call-header--clickable` : ''}`}
+                    onClick={() => (hasResult || hasReasoning) && handleToggleToolCallItem(toolCall.id)}
+                    role={(hasResult || hasReasoning) ? "button" : undefined}
+                    tabIndex={(hasResult || hasReasoning) ? 0 : undefined}
                     onKeyDown={(e) => {
-                      if (hasResult && (e.key === 'Enter' || e.key === ' ')) {
+                      if ((hasResult || hasReasoning) && (e.key === 'Enter' || e.key === ' ')) {
                         e.preventDefault();
                         handleToggleToolCallItem(toolCall.id);
                       }
                     }}
                   >
                     <div className={`${blockClass}__tool-call-info`}>
-                      {hasResult && (
+                      {(hasResult || hasReasoning) && (
                         <span className={`${blockClass}__tool-call-toggle ${isExpanded ? '' : `${blockClass}__tool-call-toggle--collapsed`}`}>
                           ▼
                         </span>
@@ -165,6 +166,12 @@ export function ChatMessage(props: Props) {
                       {toolCall.status === 'error' && '✗ Error'}
                     </span>
                   </div>
+                  {hasReasoning && (
+                    <div className={`${blockClass}__tool-call-reasoning ${isExpanded ? '' : `${blockClass}__tool-call-reasoning--collapsed`}`}>
+                      <div className={`${blockClass}__tool-call-reasoning-label`}>Thinking:</div>
+                      <ReactMarkdown>{toolCall.reasoning}</ReactMarkdown>
+                    </div>
+                  )}
                   {toolCall.input && (
                     <div className={`${blockClass}__tool-call-input`}>
                       <span className={`${blockClass}__tool-call-input-label`}>Query:</span>
